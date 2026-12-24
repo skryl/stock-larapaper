@@ -1,0 +1,24 @@
+name: Stock Prices (Eight • Local JS)
+strategy: static
+serverless_language: node
+refresh_interval: 60
+static_data: '{"tickers":[],"currency":"USD","demo":true,"generated_at":"","time_label":"","message":"Run the demo transform to see fictional prices."}'
+custom_fields:
+  - keyname: source
+    name: Source
+    field_type: select
+    default: demo
+    options:
+      - 'Offline demo': demo
+      - 'Twelve Data': twelvedata
+    help_text: Demo uses fictional prices. Every Twelve Data execution requests quotes. Set the display interval separately.
+  - keyname: symbol
+    name: Symbols in display order
+    field_type: string
+    default: 'DEMO1, DEMO2, DEMO3, DEMO4, DEMO5, DEMO6, DEMO7, DEMO8'
+    help_text: Replace demo placeholders before using Twelve Data. Enter 1 to 8 USD symbols separated by commas. Use SYMBOL:EXCHANGE to select a listing.
+  - keyname: twelvedata_key
+    name: Twelve Data API key
+    field_type: password
+    optional: true
+    help_text: Use only on a trusted installation with secure access. Stored in recipe configuration and visible to templates. Eight distinct symbols consume the full Basic minute allowance.
