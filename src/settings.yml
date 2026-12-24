@@ -1,0 +1,55 @@
+name: Stock Prices (Local JS)
+strategy: static
+serverless_language: node
+refresh_interval: 15
+static_data: '{"tickers":[],"currency":"","demo":true,"generated_at":"","message":"Run the JavaScript transform to populate this recipe."}'
+custom_fields:
+  - keyname: source
+    name: Data source
+    field_type: select
+    default: demo
+    options:
+      - 'Demo (fictional, offline)': demo
+      - 'Providers (uses network and may cost money)': providers
+    help_text: Providers can be contacted on every refresh. Check network access and provider quotas first.
+  - keyname: symbol
+    name: Symbols in display order
+    field_type: string
+    default: 'AAPL, SPX, XAUUSD, MSFT'
+    help_text: Separate up to 12 symbols with commas. For metals use XAUUSD, XAGUSD, XPDUSD or HGUSD.
+  - keyname: currency
+    name: Display currency
+    field_type: select
+    default: USD
+    options: [USD, EUR, CAD, CHF, GBP, KRW, CNY, JPY, INR, ZAR, CLP]
+  - keyname: extended_hours
+    name: Include extended hours
+    field_type: select
+    default: 'no'
+    options:
+      - 'No': 'no'
+      - 'Yes': 'yes'
+    help_text: Sent to Market Data for stocks and indices only.
+  - keyname: stock_requests
+    name: Stock requests
+    field_type: select
+    default: batch
+    options:
+      - 'Group stocks in one request': batch
+      - 'One request per stock': individual
+    help_text: Individual requests isolate symbol errors but can exhaust the transform timeout.
+  - keyname: names
+    name: Custom ticker names (JSON)
+    field_type: text
+    optional: true
+    help_text: 'Optional object mapping stock or index symbols to short display names, e.g. {"SPX":"S&P 500"}.'
+  - keyname: marketdata_token
+    name: Market Data token
+    field_type: password
+    optional: true
+    help_text: For provider stocks and indices only. Stored with the recipe and accessible to templates.
+  - keyname: currencyapi_key
+    name: Currencyapi key
+    field_type: password
+    optional: true
+    help_text: For provider conversion outside USD only. Stored with the recipe and accessible to templates.

@@ -1,0 +1,19 @@
+{
+  "AAPL": {"status": 203, "body": "{\"s\":\"ok\",\"symbol\":[\"AAPL\"],\"last\":[123.456,999],\"changepct\":[0.012345,0]}"},
+  "SPX": {"status": 200, "body": "{\"s\":\"ok\",\"last\":[\"5200.25\"],\"changepct\":[\"-0.015\"]}"},
+  "XAUUSD": {"status": 200, "body": "{\"symbol\":\"XAU\",\"currency\":\"USD\",\"name\":\"Gold\",\"price\":2025.25}"},
+  "XAGUSD": {"status": 200, "body": "{\"name\":\"Silver\",\"price\":20}"},
+  "XPDUSD": {"status": 200, "body": "{\"name\":\"Palladium\",\"price\":955}"},
+  "HGUSD": {"status": 200, "body": "{\"name\":\"Copper\",\"price\":4.5}"},
+  "HG": {"status": 200, "body": "{\"s\":\"ok\",\"last\":[18],\"changepct\":[0]}"},
+  "BRK B": {"status": 200, "body": "{\"s\":\"ok\",\"last\":[105],\"changepct\":[0.01]}"},
+  "ZERO": {"status": 200, "body": "{\"s\":\"ok\",\"last\":[0],\"changepct\":[null]}"},
+  "NONE": {"status": 404, "body": "{\"s\":\"no_data\"}"},
+  "BAD": {"status": 200, "body": "{\"s\":\"error\",\"errmsg\":\"untrusted upstream detail\"}"},
+  "DENIED": {"status": 401, "body": "{\"s\":\"error\"}"},
+  "LIMIT": {"status": 429, "body": "{\"s\":\"error\"}"},
+  "BROKEN": {"status": 200, "body": "invalid json"},
+  "DOWN": {"status": 503, "body": "{\"s\":\"ok\",\"last\":[999]}"},
+  "NULL": {"status": 200, "body": "{\"s\":\"ok\",\"last\":[null]}"},
+  "@fx": {"status": 200, "body": "{\"data\":{\"EUR\":{\"value\":0.8},\"CAD\":{\"value\":1.5}}}"}
+}

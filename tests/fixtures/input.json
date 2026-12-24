@@ -1,0 +1,16 @@
+{
+  "trmnl": {
+    "user": {"name": "Example"},
+    "device": {"model": null, "width": null},
+    "plugin_settings": {
+      "strategy": "static",
+      "custom_fields_values": {
+        "source": "demo",
+        "symbol": "AAPL, SPX, XAUUSD, MSFT",
+        "extended_hours": "no",
+        "stock_requests": "batch",
+        "currency": "USD"
+      }
+    }
+  }
+}

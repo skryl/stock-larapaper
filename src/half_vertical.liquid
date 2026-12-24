@@ -1,0 +1,12 @@
+{% assign count = tickers | size | at_most: 6 %}
+{% if count <= 2 %}
+  {% assign density = 'm' %}
+{% elsif count == 3 %}
+  {% assign density = 's' %}
+{% elsif count == 4 %}
+  {% assign density = 'xs' %}
+{% else %}
+  {% assign density = 'xxs' %}
+{% endif %}
+{% render 'stock_panel', tickers: tickers, count: count, columns: 1, density: density,
+  currency: currency, demo: demo, generated_at: generated_at, message: message %}

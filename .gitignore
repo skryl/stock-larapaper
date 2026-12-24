@@ -1,0 +1,9 @@
+/archive/
+/.env*
+*.pem
+*.key
+__pycache__/
+.DS_Store
+/dist/*
+!/dist/stock-price-js.zip
+!/dist/stock-price-mock.zip
